@@ -1,0 +1,4 @@
+# Clippy thresholds for the estate lint posture (mirrors trendkit).
+cognitive-complexity-threshold = 25
+too-many-arguments-threshold = 10
+type-complexity-threshold = 350

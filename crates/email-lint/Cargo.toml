@@ -1,0 +1,31 @@
+[package]
+name = "email-lint"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description.workspace = true
+readme = "README.md"
+keywords = ["email", "lint", "compliance", "text", "cold-outreach"]
+categories = ["text-processing", "command-line-utilities"]
+
+# The lib target inherits the package name (email-lint -> email_lint in
+# imports); the bin is the same package name.
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "email-lint"
+path = "src/main.rs"
+
+# Zero dependencies by design: a linter for plain text has no reason to
+# pull a parser, a regex engine, or a serde stack (EMAIL-STYLE, Oracle).
+[dependencies]
+
+[package.metadata.docs.rs]
+all-features = true
+
+[lints]
+workspace = true

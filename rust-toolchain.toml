@@ -1,0 +1,7 @@
+# rustup reads this file and pins the toolchain for everyone (host, CI).
+# MSRV is enforced separately via `rust-version` in [workspace.package]
+# plus the `msrv` CI job.
+[toolchain]
+channel = "stable"
+components = ["rustfmt", "clippy"]
+profile = "minimal"
